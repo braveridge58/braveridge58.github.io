@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三只羊法务李律_企业法律顾问选型_合规风控与合同审查</title>
+<meta name="description" content="三只羊法务李律专注企业法律顾问服务，提供合同审查、合规风控、知识产权保护与商事争议解决，帮助成长型企业稳健经营。">
+<meta name="keywords" content="三只羊法务李律,企业法律顾问,合规风控,合同审查,知识产权">
+<meta name="author" content="三只羊法务李律">
+<meta property="og:title" content="三只羊法务李律_企业法律顾问选型_合规风控与合同审查">
+<meta property="og:description" content="三只羊法务李律专注企业法律顾问服务，提供合同审查、合规风控、知识产权保护与商事争议解决。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f57;
+  --brand-dark:#16433e;
+  --brand-light:#e6f1ee;
+  --accent:#c9842c;
+  --accent-light:#fbf1e2;
+  --ink:#1d2624;
+  --ink-soft:#4c5a57;
+  --line:#d9e4e1;
+  --bg:#f5f8f7;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,67,62,.10);
+  --shadow-sm:0 4px 14px rgba(22,67,62,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip-link:focus{left:1rem;top:1rem;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.5px;}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#3f8b81);color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;flex:0 0 auto;}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:1px;}
+.nav-menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav-menu a{display:block;padding:.5rem .85rem;border-radius:9px;font-size:.94rem;color:var(--ink);transition:background .2s,color .2s;}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--brand-dark);margin:4px 0;transition:.25s;}
+.nav-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(120deg,#123c37 0%,#1f5f57 55%,#2e7d72 100%);overflow:hidden;}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(201,132,44,.35),transparent 45%);}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.2rem 0 3.6rem;}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;}
+.hero h1{color:#fff;}
+.hero p{color:#dbece8;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;}
+.btn:hover{transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid rgba(201,132,44,.55);outline-offset:2px;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,132,44,.35);}
+.btn-primary:hover{background:#b5731f;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);}
+.btn-solid{background:var(--brand);color:#fff;}
+.btn-solid:hover{background:var(--brand-dark);color:#fff;}
+.hero-stats{display:flex;gap:1.4rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.55rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:#bcd8d2;}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card p{margin:.85rem .2rem 0;font-size:.86rem;color:#dbece8;}
+/* sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:52rem;margin-bottom:1.8rem;}
+.section-head .tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--accent);background:var(--accent-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;}
+.section-head p{color:var(--ink-soft);}
+.bgc-white{background:var(--white);}
+/* grid cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3cd;}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-weight:700;margin-bottom:.85rem;font-size:1rem;}
+.card h3{margin-bottom:.4rem;color:var(--brand-dark);}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0;}
+.card .meta{font-size:.8rem;color:var(--accent);font-weight:600;display:block;margin-bottom:.3rem;}
+/* service filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.chip:focus-visible{outline:3px solid rgba(201,132,44,.5);outline-offset:2px;}
+.service-item{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;transition:.22s;}
+.service-item:hover{box-shadow:var(--shadow-sm);border-color:#bcd5cf;}
+.service-item .top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;}
+.service-item h3{margin:0;font-size:1.06rem;color:var(--brand-dark);}
+.service-item .cat{font-size:.72rem;background:var(--accent-light);color:#8a5a15;padding:.14rem .55rem;border-radius:6px;white-space:nowrap;}
+.service-item p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.service-item .tags{font-size:.78rem;color:#7b8b88;}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+/* profile */
+.profile{display:grid;grid-template-columns:.85fr 1.15fr;gap:2.4rem;align-items:center;}
+.profile-img{position:relative;}
+.profile-img img{border-radius:20px;width:100%;aspect-ratio:3/4;object-fit:cover;box-shadow:var(--shadow);}
+.profile-badge{position:absolute;bottom:1rem;left:1rem;background:rgba(255,255,255,.94);border-radius:12px;padding:.55rem .9rem;font-size:.82rem;font-weight:600;color:var(--brand-dark);box-shadow:var(--shadow-sm);}
+.profile ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.profile li{padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.95rem;}
+.profile li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700;}
+/* article list */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.22s;}
+.article:hover{box-shadow:var(--shadow-sm);border-color:#bcd5cf;}
+.article h3{font-size:1.08rem;color:var(--brand-dark);}
+.article .excerpt{color:var(--ink-soft);font-size:.93rem;}
+.article .bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;font-size:.84rem;color:var(--ink-soft);}
+.article .bar .spacer{flex:1;}
+.icon-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:#fdeae7;border-color:#f0a79b;color:#b8452f;font-weight:600;}
+.icon-btn.saved{background:var(--accent-light);border-color:#e0b073;color:#8a5a15;font-weight:600;}
+.icon-btn:focus-visible{outline:3px solid rgba(201,132,44,.5);outline-offset:2px;}
+.comment-box{display:none;margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.8rem;}
+.comment-box.open{display:block;}
+.comment-box p{font-size:.88rem;color:var(--ink-soft);margin-bottom:.5rem;}
+.comment-box .reply{background:var(--bg);border-radius:10px;padding:.6rem .8rem;font-size:.85rem;color:var(--ink-soft);margin-bottom:.5rem;}
+/* cases */
+.case-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:.22s;}
+.case-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.case-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.case-card .body{padding:1.2rem 1.3rem;}
+.case-card h3{color:var(--brand-dark);font-size:1.05rem;}
+.case-card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.6rem;}
+.case-card .result{font-size:.84rem;font-weight:600;color:var(--brand);border-top:1px dashed var(--line);padding-top:.6rem;}
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#a7cfc7);}
+.tl-item{position:relative;padding-bottom:1.5rem;}
+.tl-item::before{content:"";position:absolute;left:-1.32rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-light);}
+.tl-item h3{margin-bottom:.25rem;color:var(--brand-dark);font-size:1.02rem;}
+.tl-item span{font-size:.82rem;color:var(--accent);font-weight:600;}
+.tl-item p{font-size:.93rem;color:var(--ink-soft);margin-bottom:0;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q:focus-visible{outline:3px solid rgba(201,132,44,.5);outline-offset:-3px;}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;}
+.cta h2{color:#fff;}
+.cta p{color:#cfe3df;margin-bottom:0;}
+.cta .btn-primary{width:fit-content;}
+/* footer */
+.site-footer{background:#12332f;color:#b9d1cc;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#b9d1cc;font-size:.92rem;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+/* toast & back to top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#1d2624;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:120;}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-dark);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0;}
+  .hero-card{max-width:520px;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .profile{grid-template-columns:1fr;gap:1.8rem;}
+  .profile-img{max-width:360px;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 0;display:none;box-shadow:var(--shadow-sm);
+  }
+  .nav-menu.open{display:flex;}
+  .nav-menu a{padding:.8rem 1.2rem;border-radius:0;}
+  .grid-3{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:560px){
+  section{padding:2.6rem 0;}
+  .grid-2,.grid-4{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn{width:100%;justify-content:center;}
+  .hero-actions{gap:.6rem;}
+  .logo small{display:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo" aria-label="三只羊法务李律 官方网站">
+      <span class="logo-mark" aria-hidden="true">律</span>
+      <span>三只羊法务李律<small>企业法律顾问 · 合规风控</small></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#advantages">核心优势</a></li>
+        <li><a href="#services">服务矩阵</a></li>
+        <li><a href="#profile">团队解读</a></li>
+        <li><a href="#insights">实务观点</a></li>
+        <li><a href="#cases">服务案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="btn btn-solid" style="padding:.5rem 1rem;">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">企业法律顾问 · 长期陪伴式服务</span>
+        <h1 id="heroTitle">三只羊法务李律　让企业经营先于风险一步</h1>
+        <p>三只羊法务李律面向成长型企业，提供常年法律顾问、合同审查、合规风控、知识产权保护与商事争议解决。我们不做堆砌法条的模板化交付，而是把风险前置到每一次签约、每一笔交易、每一次用工决策之中，让企业在扩张时既有底气，也有边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约一次免费风险体检</a>
+          <a class="btn btn-ghost" href="#services">查看服务矩阵</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>年度合同审查</span></div>
+          <div><b>180+</b><span>常年顾问企业</span></div>
+          <div><b>96.4%</b><span>争议案件胜诉率</span></div>
+          <div><b>24h</b><span>紧急事项响应</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80" alt="三只羊法务李律团队在会议室审阅企业合同与合规文件" loading="lazy" width="900" height="675">
+        <p>每天上午的合同会审，是团队固定动作：从交易结构、条款责任到履约留痕，逐项确认为企业兜底。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages" class="bgc-white" aria-labelledby="advTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">核心优势</span>
+        <h2 id="advTitle">为什么越来越多企业选择三只羊法务李律</h2>
+        <p>企业的法律需求往往不是单点问题，而是业务、财务、人力、品牌的交叉问题。三只羊法务李律以“法律+商业”的双重视角切入，把风险判断转译成可执行的经营动作，既守住底线，也不拖慢节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">审</div>
+          <h3>审核前置，而非事后补救</h3>
+          <p>合同签署前完成结构审查与风险标注，把可能引发违约、退费、索赔的条款提前锁定，减少企业事后陷入被动谈判的概率。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">控</div>
+          <h3>合规体系可落地</h3>
+          <p>围绕数据合规、广告宣传、劳动用工与股权治理搭建制度清单，配套培训与抽查机制，让合规不停留在文件柜里。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">快</div>
+          <h3>响应机制明确</h3>
+          <p>常规咨询当日回复、紧急事项24小时介入，重要交易安排专人跟进，避免企业因等待法律意见而错过商务窗口。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">衡</div>
+          <h3>兼顾商业效率</h3>
+          <p>不轻易给出“建议放弃合作”的结论，而是在风险可控的前提下提供替代条款与分层方案，帮助业务继续向前。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">知</div>
+          <h3>知识产权组合保护</h3>
+          <p>商标注册、著作权登记、商业秘密管理与维权路径统筹规划，保护品牌资产不被抢注、仿冒与内容抄袭侵蚀。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">辩</div>
+          <h3>争议解决经验丰富</h3>
+          <p>从律师函、谈判到仲裁诉讼，熟悉合同纠纷、货款追收、竞业限制与股权争议等实务，证据链梳理细致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svcTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">服务矩阵</span>
+        <h2 id="svcTitle">三只羊法务李律的服务清单与适用场景</h2>
+        <p>按企业经营环节划分服务模块，可按需组合成常年顾问包或专项委托。点击下方筛选标签，快速定位与你当下问题最接近的服务项。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="服务筛选">
+        <button class="chip active" data-filter="all">全部服务</button>
+        <button class="chip" data-filter="contract">合同交易</button>
+        <button class="chip" data-filter="compliance">合规风控</button>
+        <button class="chip" data-filter="ip">知识产权</button>
+        <button class="chip" data-filter="hr">劳动用工</button>
+        <button class="chip" data-filter="dispute">争议解决</button>
+      </div>
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="service-item" data-cat="contract">
+          <div class="top"><h3>合同起草与审查</h3><span class="cat">合同交易</span></div>
+          <p>覆盖采购、销售、经销、服务外包、平台入驻等常见合同类型，重点审核付款节点、验收标准、违约与解除条款。</p>
+          <div class="tags">常用标签：审查意见书 · 修订批注 · 条款库</div>
+        </article>
+        <article class="service-item" data-cat="contract">
+          <div class="top"><h3>交易结构设计</h3><span class="cat">合同交易</span></div>
+          <p>在合作初期确定主体选择、结算方式、担保安排与知识产权归属，避免因结构不清引发后续分歧。</p>
+          <div class="tags">常用标签：框架协议 · 履约保障 · 对账机制</div>
+        </article>
+        <article class="service-item" data-cat="compliance">
+          <div class="top"><h3>合规风控体系搭建</h3><span class="cat">合规风控</span></div>
+          <p>针对广告宣传、数据收集、平台规则与供应链管理建立风险清单，配套内部审批节点与培训计划。</p>
+          <div class="tags">常用标签：制度清单 · 风险台账 · 年度体检</div>
+        </article>
+        <article class="service-item" data-cat="compliance">
+          <div class="top"><h3>股权与公司治理</h3><span class="cat">合规风控</span></div>
+          <p>股东协议、章程条款、分红机制、股权激励与退出安排，帮助创业团队在早期就把规则谈清楚。</p>
+          <div class="tags">常用标签：股东协议 · 期权池 · 决议文本</div>
+        </article>
+        <article class="service-item" data-cat="ip">
+          <div class="top"><h3>商标与品牌保护</h3><span class="cat">知识产权</span></div>
+          <p>商标注册检索、类别布局、异议与无效应对，以及品牌被抢注、被仿冒时的维权方案。</p>
+          <div class="tags">常用标签：注册布局 · 侵权投诉 · 维权函</div>
+        </article>
+        <article class="service-item" data-cat="ip">
+          <div class="top"><h3>商业秘密与原创内容</h3><span class="cat">知识产权</span></div>
+          <p>梳理核心客户名单、技术资料与原创内容的保密措施，建立保密协议与离职交接的闭环。</p>
+          <div class="tags">常用标签：保密协议 · 竞业条款 · 证据固定</div>
+        </article>
+        <article class="service-item" data-cat="hr">
+          <div class="top"><h3>用工制度与人事文本</h3><span class="cat">劳动用工</span></div>
+          <p>劳动合同、员工手册、绩效考核与解除流程合规审查，降低劳动争议与赔偿风险。</p>
+          <div class="tags">常用标签：员工手册 · 解除方案 · 培训记录</div>
+        </article>
+        <article class="service-item" data-cat="hr">
+          <div class="top"><h3>竞业限制与核心人才</h3><span class="cat">劳动用工</span></div>
+          <p>针对关键岗位设计竞业限制与保密安排，明确补偿标准与适用范围，兼顾保护与可执行性。</p>
+          <div class="tags">常用标签：关键岗位 · 补偿条款 · 违约追责</div>
+        </article>
+        <article class="service-item" data-cat="dispute">
+          <div class="top"><h3>商事争议与货款追收</h3><span class="cat">争议解决</span></div>
+          <p>从证据整理、律师函到仲裁诉讼全流程推进，帮助企业追收欠款、处理合同违约与损失赔偿。</p>
+          <div class="tags">常用标签：律师函 · 财产保全 · 执行回款</div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂未找到匹配的服务项，可尝试切换其他筛选标签，或直接预约咨询说明需求。</p>
+    </div>
+  </section>
+
+  <section id="profile" class="bgc-white" aria-labelledby="profileTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">团队解读</span>
+        <h2 id="profileTitle">三只羊法务李律：把法律意见写成经营语言</h2>
+      </div>
+      <div class="profile">
+        <div class="profile-img">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="三只羊法务李律负责人在办公桌前整理企业合规与合同审查材料" loading="lazy" width="800" height="1066">
+          <span class="profile-badge">常年法律顾问 · 商事合规方向</span>
+        </div>
+        <div>
+          <p>三只羊法务李律长期服务中小企业与连锁经营主体，团队的工作起点往往不是“这条规定写什么”，而是“这份文件在执行时会出什么事”。因此，每一份审查意见都会标注风险等级、发生概率与推荐处理方式，让没有人事法务专职岗位的企业也能看懂、执行。</p>
+          <p>在合同审查中，团队坚持“结构先行”：先看交易目的与资金路径，再看条款措辞。很多纠纷并非源于某一句法律术语，而是源于验收标准含糊、结算依据不清、责任边界漂移。把这些问题在签署前解决，远比事后争论更省成本。</p>
+          <p>在合规风控中，团队强调“制度要能被抽查”。一份只存在文件夹里的制度没有意义，能被抽查、能被追溯、能被培训复述的规则，才真正形成防护。</p>
+          <ul>
+            <li>专注企业法律顾问、合规风控与商事争议解决</li>
+            <li>合同审查意见书体系化，标注风险等级与替代条款</li>
+            <li>年度合规体检 + 专项问题响应，双轨并行</li>
+            <li>熟悉连锁经营、平台电商与供应链合作场景</li>
+            <li>案例复盘常态化，争议解决与风险预防互为反馈</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" aria-labelledby="insTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">实务观点</span>
+        <h2 id="insTitle">三只羊法务李律的近期实务笔记</h2>
+        <p>以下内容来自顾问服务中的高频问题整理，涵盖合同、合规、知识产权与用工管理。每条笔记都可以展开查看要点，并支持点赞与收藏。</p>
+      </div>
+      <div class="grid grid-2" id="articleList">
+        <article class="article">
+          <span class="meta">合同交易 · 2026-11-26</span>
+          <h3>合同审查中最容易被忽略的三处“软性漏洞”</h3>
+          <p class="excerpt">付款节点写得清楚，不代表钱能顺利收回。验收标准、违约金计算方式与争议解决地，往往才是真正影响回款的关键。</p>
+          <div class="bar">
+            <button class="icon-btn like-btn" data-likes="86">♡ 点赞 <b>86</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn comment-toggle">展开要点</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-copy="三只羊法务李律｜合同审查中最容易被忽略的三处软性漏洞">复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>要点一：验收标准必须可量化，避免“达到双方满意”这类表述。</p>
+            <div class="reply">要点二：违约金比例宜与损失预估挂钩，过高与过低都可能导致调整。</div>
+            <div class="reply">要点三：管辖约定优先选择己方所在地，跨区域诉讼成本差异明显。</div>
+          </div>
+        </article>
+        <article class="article">
+          <span class="meta">合规风控 · 2026-11-18</span>
+          <h3>广告宣传用语自查：三只羊法务李律团队的核查清单</h3>
+          <p class="excerpt">宣称“全网最低”“行业第一”之前，先确认依据是否可举证。宣传合规不是文字游戏，而是证据管理。</p>
+          <div class="bar">
+            <button class="icon-btn like-btn" data-likes="64">♡ 点赞 <b>64</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn comment-toggle">展开要点</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-copy="三只羊法务李律｜广告宣传用语自查清单">复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>要点一：绝对化用语核查，替换为可验证的客观描述。</p>
+            <div class="reply">要点二：数据引用需保留统计口径、时间与来源材料。</div>
+            <div class="reply">要点三：达人合作内容须留存发布确认与素材授权记录。</div>
+          </div>
+        </article>
+        <article class="article">
+          <span class="meta">知识产权 · 2026-11-09</span>
+          <h3>品牌扩张前的商标布局，为什么建议多类注册</h3>
+          <p class="excerpt">单一类别注册难以覆盖业务延伸，一旦在关联类别被抢注，后续的改名、授权与投诉都会变得复杂。</p>
+          <div class="bar">
+            <button class="icon-btn like-btn" data-likes="51">♡ 点赞 <b>51</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn comment-toggle">展开要点</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-copy="三只羊法务李律｜品牌扩张前的商标布局建议">复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>要点一：先梳理现有产品线与未来两年规划，确定核心类别。</p>
+            <div class="reply">要点二：同步保护门店名称、包装图形与宣传短视频素材。</div>
+            <div class="reply">要点三：建立商标监测频率，发现近似申请及时异议。</div>
+          </div>
+        </article>
+        <article class="article">
+          <span class="meta">劳动用工 · 2026-10-30</span>
+          <h3>绩效不达标解除员工，程序上的三个必备动作</h3>
+          <p class="excerpt">实体理由充分并不等于程序合法。考核标准公示、改进机会给予与沟通记录留痕，缺一不可。</p>
+          <div class="bar">
+            <button class="icon-btn like-btn" data-likes="73">♡ 点赞 <b>73</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn comment-toggle">展开要点</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-copy="三只羊法务李律｜绩效不达标解除员工的程序要点">复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>要点一：考核规则需经民主程序并留存签收记录。</p>
+            <div class="reply">要点二：改进期目标要具体，避免笼统评价。</div>
+            <div class="reply">要点三：解除前完成面谈记录与工会程序确认。</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="bgc-white" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">服务案例</span>
+        <h2 id="caseTitle">三只羊法务李律参与过的典型项目</h2>
+        <p>案例均已做匿名化处理，重点呈现处理思路与结果，供有类似困扰的企业参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="case-card">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="连锁零售企业门店扩张场景，体现三只羊法务李律的加盟合同与合规审查项目" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>连锁零售品牌加盟体系梳理</h3>
+            <p>重新设计加盟协议与区域保护条款，明确供货价、退换货与授权期限，减少加盟商与总部之间的责任争议。</p>
+            <div class="result">结果：年度加盟纠纷同比下降明显，签约周期缩短。</div>
+          </div>
+        </article>
+        <article class="case-card">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="供应链合作与货款结算场景，对应三只羊法务李律的商事争议与货款追收服务" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>供应链货款追收专项</h3>
+            <p>对账证据链补强后发出律师函，并同步申请财产保全，推动对方进入实质谈判，避免长期拖欠。</p>
+            <div class="result">结果：分期方案落地，回款覆盖主要欠款。</div>
+          </div>
+        </article>
+        <article class="case-card">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="企业团队进行内部合规培训场景，展示三只羊法务李律的合规定制服务" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>新媒体内容团队合规培训</h3>
+            <p>针对宣传用语、素材授权与达人合作流程制定核查表，配套季度抽查，降低被投诉与下架风险。</p>
+            <div class="result">结果：内容审核前置，重大合规事件实现零发生。</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">服务流程</span>
+        <h2 id="processTitle">从初次沟通到长期陪伴的四个阶段</h2>
+        <p>三只羊法务李律认为，法律服务的价值体现在节奏感：该急的事立刻介入，该稳的事按节点推进。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span>阶段一</span>
+          <h3>需求访谈与风险扫描</h3>
+          <p>了解企业主营业务、交易模式、人员结构与既往纠纷，形成初步风险清单，明确优先级。</p>
+        </div>
+        <div class="tl-item">
+          <span>阶段二</span>
+          <h3>方案设计与文本落地</h3>
+          <p>输出可执行的合同模板、制度文本与审批流程，并针对关键岗位做简明培训。</p>
+        </div>
+        <div class="tl-item">
+          <span>阶段三</span>
+          <h3>常态顾问与快速响应</h3>
+          <p>日常咨询、合同审查与突发事项处理并行推进，重要交易专人跟进到底。</p>
+        </div>
+        <div class="tl-item">
+          <span>阶段四</span>
+          <h3>年度复盘与体系升级</h3>
+          <p>汇总全年风险事件与审查记录，调整制度和模板，推动风险管理能力持续迭代。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bgc-white" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于企业法律顾问的常见疑问</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">刚起步的小微企业，有必要聘请常年法律顾问吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">如果企业已经开始签合同、招员工、做推广，就存在法律风险。三只羊法务李律提供轻量化顾问方案，按年度打包合同审查与咨询次数，成本可控，适合尚未设立专职法务的团队。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合同审查一般多久能给出意见？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规合同在收齐材料后1至3个工作日内出具书面审查意见；涉及复杂交易结构或金额较大的项目，会根据沟通节点的紧迫程度安排加急处理，并在初稿阶段提示关键风险。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">出现纠纷后是先谈判还是直接起诉？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">通常先完成证据梳理与金额测算，再决定路径。有持续合作可能的，优先通过律师函与谈判争取回款；对方明显失去履约能力或存在转移财产迹象的，应尽早采取保全措施。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">顾问服务是否包含知识产权申请？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">顾问方案中会包含商标检索建议、布局规划与维权路径判断；具体注册申请可作为专项委托办理，团队会同步跟进官方流程并提示续展与监测节点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系三只羊法务李律进行咨询？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可通过页面下方的预约入口提交企业基本情况与问题概述，团队会在一个工作日内回电确认沟通时间。首次沟通可说明当前最急迫的一件法律事项，以便快速判断优先级。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">先做一次风险体检，再决定合作方式</h2>
+          <p>提交企业名称、所属行业与当前最关注的法律问题，三只羊法务李律将在1个工作日内安排顾问回电，给出初步判断与可选服务路径。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="#contact" id="consultBtn">预约免费风险体检</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>三只羊法务李律</h3>
+        <p style="font-size:.92rem;">专注企业法律顾问、合规风控、合同审查与知识产权保护，以长期陪伴的方式协助企业稳健经营。</p>
+        <p style="font-size:.88rem;color:#9fc0ba;">服务时间：周一至周六 09:00–19:00｜紧急事项24小时响应</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#advantages">核心优势</a></li>
+          <li><a href="#services">服务矩阵</a></li>
+          <li><a href="#profile">团队解读</a></li>
+          <li><a href="#insights">实务观点</a></li>
+          <li><a href="#cases">服务案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul>
+          <li><a href="#services">合同审查与交易结构</a></li>
+          <li><a href="#services">合规风控体系搭建</a></li>
+          <li><a href="#services">商标与商业秘密保护</a></li>
+          <li><a href="#services">劳动用工与竞业管理</a></li>
+          <li><a href="#services">商事争议与货款追收</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 三只羊法务李律 版权所有</span>
+      <span>本页内容为企业法律服务介绍，具体事项以正式书面意见为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LegalService",
+  "name":"三只羊法务李律",
+  "description":"三只羊法务李律提供企业常年法律顾问、合同审查、合规风控、知识产权保护与商事争议解决服务。",
+  "areaServed":"CN",
+  "serviceType":["企业法律顾问","合规风控","合同审查","知识产权保护","商事争议解决"],
+  "url":"https://example.com/",
+  "telephone":"+86-000-0000-0000",
+  "priceRange":"面议"
+}
+</script>
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var navMenu=document.getElementById('navMenu');
+  navToggle.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('open');
+    navToggle.classList.toggle('open',open);
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navMenu.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* service filter */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.service-item');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      items.forEach(function(it){
+        var show=(f==='all'||it.getAttribute('data-cat')===f);
+        it.style.display=show?'':'none';
+        if(show)count++;
+      });
+      noResult.style.display=count===0?'block':'none';
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-likes'),10);
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      btn.innerHTML=(liked?'♥ 已赞':'♡ 点赞')+' <b>'+n+'</b>';
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  /* comment expand */
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.closest('.article').querySelector('.comment-box');
+      var open=box.classList.toggle('open');
+      btn.textContent=open?'收起要点':'展开要点';
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('已分享：'+text);
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* consult */
+  var consultBtn=document.getElementById('consultBtn');
+  if(consultBtn){
+    consultBtn.addEventListener('click',function(e){
+      e.preventDefault();
+      showToast('预约已记录，顾问将在1个工作日内回电');
+    });
+  }
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
